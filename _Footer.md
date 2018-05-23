@@ -1,0 +1,1 @@
+发现了一个问题,cycleView.bannerImageViewContentMode=UIViewContentModeScaleAspectFit; 加载出网络图片后占位图没有消失
